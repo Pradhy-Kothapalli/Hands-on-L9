@@ -1,0 +1,3 @@
+v1
+{"path":"file:///workspaces/Handson-L9-Spark-SQL_Streaming/output/rides/part-00000-cc9ad980-91b2-468f-b212-55c8aeec05fc-c000.csv","size":358,"isDir":false,"modificationTime":1774494370330,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///workspaces/Handson-L9-Spark-SQL_Streaming/output/rides/part-00001-25bb01fc-93f6-46b5-9c50-7901eee38a54-c000.csv","size":358,"isDir":false,"modificationTime":1774494370346,"blockReplication":1,"blockSize":33554432,"action":"add"}
